@@ -1,0 +1,7 @@
+/Users/shivambhardwaj/Desktop/MargApi/analytics-service/src/test/java/in/shivambhardwaj/margapi/analytics/AnalyticsServiceApplicationTests.java
+/Users/shivambhardwaj/Desktop/MargApi/analytics-service/src/test/java/in/shivambhardwaj/margapi/analytics/config/AnalyticsApiSecurityConfigTest.java
+/Users/shivambhardwaj/Desktop/MargApi/analytics-service/src/test/java/in/shivambhardwaj/margapi/analytics/controller/AnalyticsControllersWebMvcTest.java
+/Users/shivambhardwaj/Desktop/MargApi/analytics-service/src/test/java/in/shivambhardwaj/margapi/analytics/repository/ApiAccessEventAggregationRepositoryTest.java
+/Users/shivambhardwaj/Desktop/MargApi/analytics-service/src/test/java/in/shivambhardwaj/margapi/analytics/service/AccessEventIngestionServiceTest.java
+/Users/shivambhardwaj/Desktop/MargApi/analytics-service/src/test/java/in/shivambhardwaj/margapi/analytics/service/AnalyticsQueryServiceTest.java
+/Users/shivambhardwaj/Desktop/MargApi/analytics-service/src/test/java/in/shivambhardwaj/margapi/analytics/service/TenantContextTest.java

@@ -1,0 +1,7 @@
+in/shivambhardwaj/margapi/analytics/service/AnalyticsQueryServiceTest.class
+in/shivambhardwaj/margapi/analytics/service/AccessEventIngestionServiceTest.class
+in/shivambhardwaj/margapi/analytics/AnalyticsServiceApplicationTests.class
+in/shivambhardwaj/margapi/analytics/config/AnalyticsApiSecurityConfigTest.class
+in/shivambhardwaj/margapi/analytics/repository/ApiAccessEventAggregationRepositoryTest.class
+in/shivambhardwaj/margapi/analytics/controller/AnalyticsControllersWebMvcTest.class
+in/shivambhardwaj/margapi/analytics/service/TenantContextTest.class
